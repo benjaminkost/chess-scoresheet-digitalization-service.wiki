@@ -1,1 +1,3 @@
-Welcome to the chess-scoresheet-digitalization-service wiki!
+Abrieviation of project name: CSDS
+
+
