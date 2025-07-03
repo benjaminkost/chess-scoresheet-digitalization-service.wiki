@@ -1,3 +1,3 @@
-Abrieviation of project name: CSDS
+Abbreviation of project name: CSDS
 
 
