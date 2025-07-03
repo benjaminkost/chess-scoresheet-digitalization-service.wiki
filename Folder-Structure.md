@@ -44,6 +44,5 @@ Store log files or output logs generated during training or inference.
 
 # Saved Objects
 If your project involves saving intermediate objects or serialized data, such as pickled files or serialized models, you can create a folder to store them.
-[[Home]]
 
 __Source__: https://dev.to/luxdevhq/generic-folder-structure-for-your-machine-learning-projects-4coe
