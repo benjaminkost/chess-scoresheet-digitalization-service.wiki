@@ -37,3 +37,4 @@
 - 
 ## Sources
 - https://blog.devops.dev/building-enterprise-python-microservices-with-fastapi-in-2025-3-10-project-setup-1113658c9f0e
+- https://github.com/NitheshSinghSanjay/Structuring-Microservices-Projects
