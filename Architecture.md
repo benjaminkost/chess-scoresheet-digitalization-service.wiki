@@ -6,7 +6,7 @@
 - [fastAPI](https://fastapi.tiangolo.com/)
 
 # Build libary
--[Poetry](https://python-poetry.org/)
+- [Poetry](https://python-poetry.org/)
 
 # Testing Framework
 - [pytest](https://docs.pytest.org/en/stable/)
