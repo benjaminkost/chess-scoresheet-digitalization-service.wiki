@@ -1,16 +1,16 @@
 # Containerization tool
-- Docker
-- Docker compose
+- [Docker](https://www.docker.com/)
+- [Docker compose](https://docs.docker.com/compose/)
 
 # API framework
-- fastAPI
+- [fastAPI](https://fastapi.tiangolo.com/)
 
 # Build libary
-- poetry
+-[Poetry](https://python-poetry.org/)
 
 # Testing Framework
-- pytest
-- pytest-mock
+- [pytest](https://docs.pytest.org/en/stable/)
+- [pytest-mock](https://pytest-mock.readthedocs.io/en/latest/)
 
 # API client tool
-- Bruno
+- [Bruno](https://www.usebruno.com/)
